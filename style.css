@@ -20,6 +20,21 @@ html {
     background-color: #222529;
 }
 
+.RPG1{
+        width: 28%;
+}
+.Ação1{
+        width: 28%;
+}
+.Casual1 {
+        width: 28%;
+}
+.Aventura1{
+        width: 28%;
+}
+.Terror1 {
+    width: 28%;
+}
 .Jogo_do_momento {
     width: 28%;
 }
