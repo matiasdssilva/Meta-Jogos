@@ -20,74 +20,24 @@ html {
     background-color: #222529;
 }
 
-.RPG1{
-        width: 28%;
-}
-.Ação1{
-        width: 28%;
-}
-.Casual1 {
-        width: 28%;
-}
-.Aventura1{
-        width: 28%;
-}
-.Terror1 {
-    width: 28%;
-}
-.Jogo_do_momento {
-    width: 28%;
-}
-
-
-.jogo2{
-    width: 28%;
-}
-
 .logomarca {
-    width: 12vw;
+    width: 28%;
 }
 
-.titulo {
-    font-size: 48px;
-    font-weight: 700;
-    line-height: 4rem;
-    color: #33303e;
-    font-family: "Mochiy Pop One", sans-serif;
+.Categoria {
+
+    text-align: center;
 }
 
-.menu {
+.container {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 85%;
-    margin: 0 auto;
+    gap: 30px;
 }
 
-.links-navegacao {
-    display: flex;
-    list-style-type: none;
-}
-
-.links-navegacao li a {
-    padding: 0;
-    margin: 16px;
-    color: #fbfbfb;
-    text-decoration: none;
-    font-size: 1.3rem;
-    font-weight: 500;
-}
-
-li.cadastrar a{
-    padding: 8px;
-    margin: 0;
-    border-radius: 10px;
-    border: 1px solid;
-    background-color: #d1a52a;
-}
-
-li.cadastrar a:hover {
-    font-size: 1.4rem;
-    padding: 10px 13px;
-    transition: 0.5s;
+.cat-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    justify-content: center;
 }
